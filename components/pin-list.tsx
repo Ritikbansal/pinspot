@@ -136,7 +136,6 @@ export default function PinList({
                     >
                       Pin #{index + 1}
                     </span>
-                    <Navigation className="h-3 w-3 text-muted-foreground ml-auto" />
                   </div>
 
                   {/* Coordinates */}

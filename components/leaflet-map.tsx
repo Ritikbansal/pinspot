@@ -173,7 +173,7 @@ export default function LeafletMap() {
   const { pins, removePin, hoveredPinId } = usePinStore();
   const mapRef = useRef<L.Map | null>(null);
 
-  const center: [number, number] = [-37.8136, 144.9631];
+  const center: [number, number] = [30.492527, 436.600253];
 
   const zoomIn = useCallback(() => {
     if (mapRef.current) mapRef.current.zoomIn();
